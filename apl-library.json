@@ -1,20 +1,20 @@
 {
-  "name": "serverless_wsgi",
-  "package": "serverless-wsgi",
-  "version": "1.0.0",
-  "title": "مكتبة serverless_wsgi — مكتبة serverless_wsgi للغة APL للغة APL",
-  "description": "مكتبة serverless_wsgi للغة APL. كلمات عربية للغة APL تلف حزمة serverless_wsgi.",
-  "entry": "serverless_wsgi_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "serverless-wsgi"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "serverless_wsgi"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-serverless_wsgi"
+ "name": "serverless_wsgi",
+ "package": "serverless-wsgi",
+ "version": "1.0.0",
+ "title": "مكتبة serverless_wsgi للغة APL",
+ "description": "مكتبة serverless_wsgi للغة APL. كلمات عربية للغة APL تلف حزمة serverless_wsgi.",
+ "entry": "serverless_wsgi_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "serverless-wsgi"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "serverless_wsgi"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-serverless_wsgi"
 }
